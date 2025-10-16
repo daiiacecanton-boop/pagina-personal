@@ -1,0 +1,24 @@
+/* Navbar transparente al inicio */
+#navbar {
+  transition: background 0.6s, padding 0.6s;
+  padding: 15px 0;
+}
+
+/* Cuando baja el usuario */
+#navbar.scrolled {
+  background: linear-gradient(90deg, rgba(0,0,0,0.9), rgba(255,182,193,0.9)); 
+  /* negro → rosa pastel */
+  padding: 8px 0;
+}
+
+.carousel-caption h2 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px #000;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 4px #000;
+}
+
